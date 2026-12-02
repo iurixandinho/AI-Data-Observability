@@ -32,3 +32,48 @@ The model flags unusual synthetic observations; no labeled dataset or predictive
 ## Roadmap
 
 Predictive evaluation, optional local LLM, real authentication, scheduled ingestion and deployment automation are future extensions, not implemented features.
+
+## Version 1.1 - Professional Interface
+
+### New Features
+
+- Professional dark theme and redesigned sidebar.
+- Executive dashboard with four key performance indicators.
+- Interactive Altair charts.
+- Pipeline and date range filters.
+- Financial reconciliation and mismatch rate.
+- CSV export of financial discrepancies.
+- Visual anomaly detection using Isolation Forest.
+- Enhanced rule-based insight assistant.
+- Simulated Analyst and Viewer access profiles.
+- Responsive dashboard layout.
+
+### Validation
+
+- 12 automated regression tests passed locally.
+- Four dashboard modules visually validated.
+- Pipeline and date range filters validated.
+- Financial audit CSV export validated.
+- Simulated access policies validated.
+- Dependency consistency verified with pip check.
+
+### Melhorias da versao 1.1
+
+- Interface profissional com tema escuro.
+- Indicadores executivos e graficos interativos.
+- Filtros por periodo e pipeline.
+- Exportacao da auditoria financeira em CSV.
+- Visualizacao aprimorada das anomalias.
+- Controle demonstrativo de perfis de acesso.
+
+### Technical Stack
+
+Python | Pandas | Scikit-learn | Streamlit | Altair | SQLite | GitHub Actions
+
+### Important Notice
+
+This project uses synthetic data exclusively.
+Anomaly detection is not a measure of predictive accuracy.
+Access profiles are simulated, not real authentication.
+The insight assistant is rule-based, not an LLM.
+This application is a portfolio demonstration, not a production service.

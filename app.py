@@ -1,10 +1,11 @@
-﻿import streamlit as st
+import streamlit as st
 import pandas as pd
 import altair as alt
 
 from observability.demo import generate
 from observability.analytics import audit, anomalies, summarize, explain
 from observability.access import allowed, require
+from observability.executive_ui import render_executive
 
 st.set_page_config(
     page_title="AI Data Observability",
@@ -37,7 +38,7 @@ st.markdown("""
 # SIDEBAR
 
 st.sidebar.title("DATA OBSERVABILITY")
-st.sidebar.caption("Intelligence Platform | v1.1")
+st.sidebar.caption("Intelligence Platform | v1.2")
 
 st.sidebar.divider()
 
@@ -49,6 +50,7 @@ role = st.sidebar.selectbox(
 st.sidebar.caption("Demo permissions only. No authentication.")
 
 pages = {
+    "Advanced Executive Dashboard": "overview",
     "Executive Overview": "overview",
     "Financial Audit": "audit",
     "Anomaly Detection": "anomalies",
@@ -115,7 +117,10 @@ ml = anomalies(frame) if len(frame) >= 10 else None
 
 # EXECUTIVE OVERVIEW
 
-if page == "Executive Overview":
+if page == "Advanced Executive Dashboard":
+    render_executive(frame)
+
+elif page == "Executive Overview":
 
     st.header("Executive Overview")
 
@@ -319,4 +324,4 @@ else:
     )
 
 st.divider()
-st.caption("AI Data Observability v1.1 | Independent Portfolio Demonstration")
+st.caption("AI Data Observability v1.2 | Independent Portfolio Demonstration")

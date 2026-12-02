@@ -77,3 +77,18 @@ Anomaly detection is not a measure of predictive accuracy.
 Access profiles are simulated, not real authentication.
 The insight assistant is rule-based, not an LLM.
 This application is a portfolio demonstration, not a production service.
+
+## Version 1.2 - Advanced Executive Dashboard
+
+- Financial Data Quality Score.
+- Pipeline Health Score.
+- Configurable SLA latency threshold.
+- Pipeline performance ranking.
+- Historical performance trends.
+- Financial severity classification.
+- CSV severity report export.
+- Deterministic executive summary.
+- 32 automated tests passed locally.
+
+All data is synthetic. SLA thresholds, severity levels
+and health score weights are demonstrative.
